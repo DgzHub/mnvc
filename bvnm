@@ -1,0 +1,1 @@
+loadstring(game:HttpGet("https://www.keyforge.win/v1/load/cmtg9qpmi26tnj4p4ds3rpx3o?e=1&script=cmtgcbqx02bdzj4p4i5m76wb4&lsig=G1ysOrRtKYv6KnSzQ8prSVZnc2AT0P7ek2L2peBCo38".."&_cb="..tostring(os.clock()).."-"..tostring(math.random(1,1e9)),true))()
